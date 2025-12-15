@@ -1,0 +1,29 @@
+---
+alwaysApply: true
+---
+# SaaS Template Development Rules
+
+## Context
+This project is a reusable SaaS template, not a product implementation.
+Code must serve as a clean, understandable example for future reuse.
+
+## Core Principles
+- Prioritize clarity over cleverness
+- Keep everything modular, composable, and easy to remove or replace
+- Avoid hard-coded business logic or assumptions
+- No dead code, no unused imports, no warnings or errors
+
+## Code Quality
+- Use explicit, self-explanatory naming for files, components, and variables
+- Follow consistent folder and file structure
+- Prefer small, focused files over large multi-purpose ones
+
+## Documentation
+- Every non-trivial file must include a short documentation block under imports
+- Explain what the file does, how to use it, and how to extend or modify it
+- Code should be readable even without external documentation
+
+## Examples & Defaults
+- Treat all implementations as reference examples
+- Provide sensible defaults that can be safely changed
+- Avoid over-engineering or premature abstraction
